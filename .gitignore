@@ -1,3 +1,4 @@
 out/
 *.tgz
 __pycache__/
+*-kit/
